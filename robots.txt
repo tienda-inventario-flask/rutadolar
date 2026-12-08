@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Reemplaza rutadolar.com por tu dominio real cuando publiques
+Sitemap: https://rutadolar.com/sitemap-index.xml
